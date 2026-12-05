@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#3E5641">
+  <title>Arma tu día de trabajo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="brand">Instituto Educativo Superior de Posgrado e Idiomas de Inglés</header>
+    <section class="intro">
+      <p class="eyebrow">PLANIFICA TU SEMANA</p>
+      <h1>Arma tu día de trabajo</h1>
+      <p>Elige tus días y cuéntanos cuántas personas asistirán. Te ayudamos a preparar tu reserva.</p>
+    </section>
+    <section class="planner" aria-labelledby="days-title">
+      <div class="section-heading"><span class="step">1</span><div><h2 id="days-title">Elige tus días</h2><p>Puedes seleccionar más de uno.</p></div></div>
+      <div id="day-list" class="day-list"></div>
+    </section>
+    <aside class="total-card" aria-live="polite">
+      <div><span class="total-label">Total estimado de estudiantes</span><strong id="total">0</strong></div>
+      <span class="total-note">Suma de las personas por día</span>
+    </aside>
+    <section class="request">
+      <label for="request-text">¿Qué necesitas?</label>
+      <textarea id="request-text" rows="2" maxlength="180" placeholder="Por ejemplo: información sobre horarios y disponibilidad"></textarea>
+    </section>
+    <a id="whatsapp" class="whatsapp disabled" href="#" aria-disabled="true">Reservar por WhatsApp <span aria-hidden="true">↗</span></a>
+    <p class="footnote">La disponibilidad se confirma por WhatsApp. No pedimos datos personales.</p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
